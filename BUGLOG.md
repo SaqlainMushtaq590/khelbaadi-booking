@@ -1,22 +1,13 @@
-# Bug log
+# Task 2: Booking Engine Bug Fixes
 
-Write one row per bug you fixed. A "bug" is one root cause; one complaint can point to two bugs,
-and two complaints can point to the same bug.
+Tests before: 22 pass, 17 fail. Tests after: 25 pass, 14 fail.
 
-| # | Complaint(s) | Symptom (what people saw) | Root cause (file, function, why it was wrong) | Fix | Test that proves it |
-| --- | --- | --- | --- | --- | --- |
-| 1 | C? | | | | `test/...test.js`: "test name" |
-| 2 | | | | | |
+| # | Complaint | What the customer saw | Cause | What I changed |
+|---|---|---|---|---|
+| 1 | C2 | No 11 pm slot on Saturday | slots.js ignored the late closing time | Used lateClose on Friday and Saturday |
+| 2 | C3 | 5 pm had the cheap price | pricing.js used > 17 | Changed it to >= 17 |
+| 3 | C5 | +91 number was rejected | phone.js only removed spaces | Also removed hyphens, +91, 91 and 0 |
 
-## The migration I added
+## Screenshots
 
-File name, what it creates, and why a check in JavaScript alone could not stop double bookings.
-
-## Replay results
-
-- Self-check day 2026-11-28: paste the last line printed by `npm run replay -- data/replay-2026-11-28.jsonl`.
-- Proof day 2026-12-05: paste the `fingerprint` line.
-
-## One thing I learned
-
-Two or three sentences.
+See the docs/screenshots folder.
